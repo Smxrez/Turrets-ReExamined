@@ -126,10 +126,11 @@
     			</researchPrerequisites>
 		    </value>
 		  </li>
-        <li Class="PatchOperationAttributeAdd">
-               <xpath>Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]</xpath>
-               <attribute>Abstract</attribute>
-               <value>True</value>
+        <li Class="PatchOperationRemove">
+               <xpath>Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]/designationCategory</xpath>
+         </li>
+        <li Class="PatchOperationRemove">
+               <xpath>Defs/ThingDef[defName="VFES_Turret_MilitaryTurret"]/researchPrerequisites</xpath>
          </li>
 		</operations>
 	</Operation>
