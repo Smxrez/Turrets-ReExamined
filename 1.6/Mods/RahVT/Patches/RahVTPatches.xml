@@ -465,12 +465,6 @@
     			</researchPrerequisites>
 		    </value>
 		  </li>
-		  <li Class="PatchOperationAdd">
-		    <xpath>/Defs/ThingDef[defName = "VFES_Turret_Searchlight"]/researchPrerequisites</xpath>
-		    <value>
-					<li>ColoredLights</li>
-		    </value>
-		  </li>
 		</operations>
 	</Operation>
 </Patch>
